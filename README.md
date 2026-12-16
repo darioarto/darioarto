@@ -17,8 +17,6 @@
 
 <br/>
 
-### `$ ls ~/stack`
-
 <p align="center">
   <sub><b>INFRASTRUCTURE</b></sub><br/><br/>
   <img src="https://skillicons.dev/icons?i=linux,kali,bash,cloudflare,nginx,docker,mysql,postgres&theme=dark" alt="Linux, Kali, Bash, Cloudflare, Nginx, Docker, MySQL, PostgreSQL"/>
@@ -35,8 +33,6 @@
   <sub><b>DEVELOPMENT</b></sub><br/><br/>
   <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,nodejs,php,java,py,swift,html,css,git&theme=dark" alt="Next.js, React, TypeScript, JavaScript, Node.js, PHP, Java, Python, Swift, HTML, CSS, Git"/>
 </p>
-
-### `$ git log --stats`
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=darioarto&show_icons=true&hide_border=true&bg_color=0B1220&title_color=22D3EE&icon_color=22D3EE&text_color=C9D1D9&ring_color=0E7490" alt="GitHub stats"/>
